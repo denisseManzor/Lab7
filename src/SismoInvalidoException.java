@@ -1,4 +1,6 @@
-package PACKAGE_NAME;
+public class SismoInvalidoException extends Exception {
 
-public class SismoInvalidoException {
+    public SismoInvalidoException(String mensaje) {
+            super(mensaje);
+    }
 }
